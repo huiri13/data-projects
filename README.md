@@ -1,1 +1,1 @@
-# Kaggle Projects
+# Data Analytics Projects
