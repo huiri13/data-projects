@@ -1,17 +1,19 @@
 # Data Analytics Projects
 
-## 대표 프로젝트
-| 프로젝트 | 분류 | 핵심 질문 | 사용 기술 |
-|---|---|---|---|
-| [직원 퇴사 예측](./kaggle/2026-12-employee-attrition) | Kaggle | 누가, 왜 회사를 떠나는가 | Python, LightGBM |
+## About Me
+마케팅 대행사·패션 브랜드에서 5년간 마케터로 일하며 광고 성과와 판매 데이터를 보고 의사결정을 해 왔습니다.
+데이터사이언스대학원에서 통계와 머신러닝을 공부하며,
+마케팅 현장의 질문을 데이터로 정의하고 모델로 답하는 분석가를 목표로 하고 있습니다.
 
-## 전체 프로젝트
-### Kaggle
-| 2026.12 | [직원 퇴사 예측](./kaggle/2026-12-employee-attrition) | 분류 | ROC-AUC 0.xx |
+- **Education**: 이화여자대학교 데이터사이언스대학원 석사 재학 (2027년 8월 졸업 예정)
+- **Experience**: 패션 브랜드 자사몰 마케터, 디지털 광고 대행사, 테마파크 운영팀 (총 6년)
+- **Interest**: 고객·마케팅 데이터 분석, 예측 모델링, A/B 테스트, 고객 세분화
+- **Skills**: Python (pandas, scikit-learn), Tableau, Arena
 
-### 개인·스터디 프로젝트
-| 기간 | 프로젝트 | 핵심 | 
-|---|---|---|
+## 프로젝트
+| No. | 프로젝트 | 분류 | 유형 | 핵심 질문 | 결과 | 
+|---|---|---|---|---|---|
+| 01 | [직원 퇴사 예측](./kaggle/2026-12-employee-attrition) | Kaggle | 분류 | 누가, 왜 회사를 떠나는가 | ROC-AUC 0.xx |
 
 ## Contact
 - Email: 1222hl@naver.com
