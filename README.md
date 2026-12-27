@@ -13,7 +13,7 @@
 ## 프로젝트
 | No. | 프로젝트 | 분류 | 유형 | 핵심 질문 | 결과 | 
 |---|---|---|---|---|---|
-| 01 | [직원 퇴사 예측](./kaggle/2026-12-employee-attrition) | Kaggle | 분류 | 누가, 왜 회사를 떠나는가 | ROC-AUC 0.xx |
+| 01 | [직원 퇴사 예측](./01-employee-attrition) | Kaggle | 분류 | 누가, 왜 회사를 떠나는가 | ROC-AUC 0.835 (Public 0.836) |
 
 ## Contact
 - Email: 1222hl@naver.com
